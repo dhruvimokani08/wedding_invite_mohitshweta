@@ -1,0 +1,341 @@
+/* ==========================================================================
+   GROOM-SIDE EXTENSIONS (Ramani Family) — Reuses ../styles.css tokens & base
+   ========================================================================== */
+
+html[lang="gu"] .shloka-box,
+html[lang="gu"] .deity-strip,
+html[lang="gu"] .tahuko-kids,
+html[lang="gu"] .poem-title,
+html[lang="gu"] .poem-signature,
+html[lang="gu"] .sneha-heading,
+html[lang="gu"] .hero-inviters-label {
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+/* Top Religious Invocation Strip */
+.deity-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  font-family: var(--font-label);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--maroon-rich);
+  margin: 0 0 18px;
+}
+
+/* Hero Groom-Side Inviters Card */
+.hero-inviters {
+  margin: 22px auto 26px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: rgba(243, 233, 216, 0.55);
+  border: 1px solid var(--gold-hairline);
+}
+
+.hero-inviters-label {
+  font-family: var(--font-label);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-antique);
+  margin: 0 0 6px;
+}
+
+.hero-inviters-names {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--maroon-deep);
+  margin: 0 0 6px;
+}
+
+.hero-inviters-addr,
+.hero-inviters-phone {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  margin: 4px 0 0;
+}
+
+.hero-salutation {
+  font-size: 0.9375rem;
+  font-style: italic;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+/* Page 2 Shloka & Quote */
+.shloka-box {
+  max-width: 680px;
+  margin: 0 auto 22px;
+  padding: 16px 20px;
+  text-align: center;
+  border-radius: 14px;
+  background: var(--surface-vellum);
+  border: 1px solid var(--gold-hairline);
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--maroon-deep);
+  line-height: 1.65;
+}
+
+.golden-quote {
+  max-width: 640px;
+  margin: 14px auto 0;
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--maroon-rich);
+  line-height: 1.65;
+}
+
+/* Sub-venue & Residence Strip below 10 Feb timeline */
+.residence-strip {
+  max-width: 760px;
+  margin: 26px auto 0;
+  padding: 20px 22px;
+  border-radius: var(--radius-card);
+  background: linear-gradient(155deg, #FFFDF9 0%, #F7ECDA 100%);
+  border: 1.5px solid var(--gold-soft);
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.residence-strip h3 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--maroon-deep);
+  margin: 0 0 6px;
+}
+
+.residence-strip p {
+  margin: 4px 0;
+  font-size: 0.9375rem;
+  color: var(--text-body);
+}
+
+.bhojan-lines {
+  list-style: none;
+  margin: 10px 0 12px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--maroon-deep);
+  font-size: 0.9375rem;
+}
+
+/* Page 3 Mangal Parichay */
+.parichay-salutation {
+  text-align: left;
+  font-weight: 600;
+  color: var(--maroon-deep);
+  margin: 18px 0 12px;
+  font-size: 1rem;
+}
+
+.parichay-ceremonies {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 26px;
+  text-align: left;
+}
+
+@media (min-width: 680px) {
+  .parichay-ceremonies {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+}
+
+/* Snehaadhin Two-Column Section */
+.sneha-card {
+  margin-top: 28px;
+  padding: 24px 20px;
+  border-radius: var(--radius-card);
+  background: rgba(255, 253, 249, 0.85);
+  border: 1.5px solid var(--gold-hairline);
+  text-align: center;
+}
+
+.sneha-heading {
+  font-family: var(--font-label);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--maroon-deep);
+  margin: 0 0 18px;
+}
+
+.sneha-cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  text-align: left;
+}
+
+@media (min-width: 640px) {
+  .sneha-cols {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+.sneha-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-body);
+}
+
+.sneha-list li {
+  padding-bottom: 6px;
+  border-bottom: 1px dashed rgba(184, 134, 45, 0.3);
+}
+
+.sneha-list li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.sneha-family-footer {
+  margin: 16px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--maroon-rich);
+}
+
+/* Tahuko & Children Invitation Box */
+.tahuko-box {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #5B101E 0%, #3E0913 100%);
+  color: #FFF8EC;
+  border: 1.5px solid var(--gold-soft);
+}
+
+.tahuko-text {
+  margin: 0;
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #FCECD0;
+}
+
+.tahuko-kids {
+  margin: 10px 0 0;
+  font-family: var(--font-label);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #FDE5A8;
+}
+
+/* Page 4 Poetry Section */
+.poems-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+@media (min-width: 780px) {
+  .poems-grid {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+  }
+}
+
+.poem-card {
+  position: relative;
+  padding: 30px 24px;
+  background: linear-gradient(165deg, #FFFDF9 0%, #FAF0DE 100%);
+  border: 1.5px solid var(--gold-soft);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.poem-card::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(184, 134, 45, 0.22);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.poem-title-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.poem-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 4vw, 2.2rem);
+  font-weight: 700;
+  color: var(--maroon-deep);
+  margin: 0;
+}
+
+.poem-stanzas {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-body);
+}
+
+.poem-stanza {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.poem-signature {
+  margin: 20px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--maroon-rich);
+  text-align: right;
+  padding-right: 10px;
+}
+
+/* Groom Footer RSVP Phone Links */
+.footer-phone-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.btn-call {
+  background: rgba(255, 248, 232, 0.14);
+  color: #FFF8EC;
+  border-color: var(--gold-soft);
+}
+
+.btn-call:hover {
+  background: rgba(255, 248, 232, 0.24);
+  transform: translateY(-2px);
+}
