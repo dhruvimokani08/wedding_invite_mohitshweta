@@ -374,6 +374,9 @@
     envelopeOverlay.setAttribute('aria-hidden', 'true');
     initAmbientEffects();
     rebuildFlightPath();
+    if (typeof revealVisibleElements === 'function') {
+      requestAnimationFrame(revealVisibleElements);
+    }
   }
 
   function spawnSealBurst() {
@@ -645,16 +648,32 @@
      6. SCROLL REVEAL OBSERVER
      ======================================================================== */
   const revealEls = document.querySelectorAll('.reveal');
+  let revealIo = null;
+
+  function revealVisibleElements() {
+    const viewBottom = window.innerHeight + 120;
+    revealEls.forEach((el) => {
+      if (el.classList.contains('is-visible')) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= viewBottom) {
+        el.classList.add('is-visible');
+        if (revealIo) revealIo.unobserve(el);
+      }
+    });
+  }
+
   if (!prefersReducedMotion && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
+    revealIo = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
+          revealIo.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
-    revealEls.forEach((el) => io.observe(el));
+    }, { rootMargin: '120px 0px', threshold: 0.01 });
+    revealEls.forEach((el) => revealIo.observe(el));
+    window.addEventListener('scroll', revealVisibleElements, { passive: true });
+    revealVisibleElements();
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
