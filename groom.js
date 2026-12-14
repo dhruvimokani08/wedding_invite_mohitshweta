@@ -533,14 +533,14 @@
   });
 
   /* ========================================================================
-     4. PHOTO ALBUM LIGHTBOX (SHARED COUPLE PHOTOS IN PARENT FOLDER)
+     4. PHOTO ALBUM LIGHTBOX
      ======================================================================== */
   const photos = [
-    { src: '../photo1.jpg', alt: 'Mohit Ramani in navy bandhgala and Shweta Lakhmani in coral lehenga smiling at each other' },
-    { src: '../photo2.jpg', alt: 'Mohit Ramani and Shweta Lakhmani walking arm in arm beneath pink bougainvillea' },
-    { src: '../photo3.jpg', alt: 'Close-up portrait of Shweta Lakhmani smiling with Mohit Ramani beside her' },
-    { src: '../photo4.jpg', alt: 'Black and white portrait of Mohit Ramani and Shweta Lakhmani embracing' },
-    { src: '../photo5.jpg', alt: 'Mohit Ramani and Shweta Lakhmani touching foreheads and holding hands outdoors' }
+    { src: 'photo1.jpg', alt: 'Mohit Ramani in navy bandhgala and Shweta Lakhmani in coral lehenga smiling at each other' },
+    { src: 'photo2.jpg', alt: 'Mohit Ramani and Shweta Lakhmani walking arm in arm beneath pink bougainvillea' },
+    { src: 'photo3.jpg', alt: 'Close-up portrait of Shweta Lakhmani smiling with Mohit Ramani beside her' },
+    { src: 'photo4.jpg', alt: 'Black and white portrait of Mohit Ramani and Shweta Lakhmani embracing' },
+    { src: 'photo5.jpg', alt: 'Mohit Ramani and Shweta Lakhmani touching foreheads and holding hands outdoors' }
   ];
 
   const lightbox = document.getElementById('lightbox');
