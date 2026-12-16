@@ -360,3 +360,19 @@ html[lang="gu"] .wax-seal-btn {
   background: rgba(255, 248, 232, 0.24);
   transform: translateY(-2px);
 }
+
+/* Compact Inline Map Cards (Page 2 Locations — Matches Kishan Farm Style) */
+.map-card--mini {
+  max-width: 440px;
+  margin-top: 14px;
+  text-align: left;
+}
+
+.residence-strip .map-card--mini {
+  margin-inline: auto;
+}
+
+.map-card--mini .map-caption {
+  padding: 11px 16px;
+  font-size: 0.875rem;
+}
