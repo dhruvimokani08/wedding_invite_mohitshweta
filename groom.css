@@ -24,6 +24,10 @@ html[lang="gu"] .wax-seal-btn {
   right: max(22px, calc(env(safe-area-inset-right) + 12px));
 }
 
+.hero {
+  padding-top: max(108px, calc(env(safe-area-inset-top) + 92px));
+}
+
 /* Top Religious Invocation Strip */
 .deity-strip {
   display: flex;
