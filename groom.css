@@ -13,6 +13,12 @@ html[lang="gu"] .hero-inviters-label {
   text-transform: none;
 }
 
+html[lang="gu"] .wax-seal-btn {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+}
+
 /* Top Religious Invocation Strip */
 .deity-strip {
   display: flex;
