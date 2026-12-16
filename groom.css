@@ -19,6 +19,11 @@ html[lang="gu"] .wax-seal-btn {
   letter-spacing: 0.08em;
 }
 
+/* Top Alignment Adjustments (First Page Only) */
+.lang-switcher {
+  right: max(22px, calc(env(safe-area-inset-right) + 12px));
+}
+
 /* Top Religious Invocation Strip */
 .deity-strip {
   display: flex;
@@ -31,6 +36,12 @@ html[lang="gu"] .wax-seal-btn {
   letter-spacing: 0.08em;
   color: var(--maroon-rich);
   margin: 0 0 18px;
+}
+
+.hero-frame .deity-strip {
+  max-width: clamp(220px, 78%, 540px);
+  margin-inline: auto;
+  padding-inline: 10px;
 }
 
 /* Hero Groom-Side Inviters Card */
