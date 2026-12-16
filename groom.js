@@ -540,14 +540,30 @@
      ======================================================================== */
   const photos = [
     { src: 'photo1.jpg', alt: 'Mohit Ramani in navy bandhgala and Shweta Lakhmani in coral lehenga smiling at each other' },
-    { src: 'photo2.jpg', alt: 'Mohit Ramani and Shweta Lakhmani walking arm in arm beneath pink bougainvillea' },
+    { src: 'photo2.JPG', alt: 'Mohit Ramani and Shweta Lakhmani walking arm in arm beneath pink bougainvillea' },
     { src: 'photo3.jpg', alt: 'Close-up portrait of Shweta Lakhmani smiling with Mohit Ramani beside her' },
     { src: 'photo4.jpg', alt: 'Black and white portrait of Mohit Ramani and Shweta Lakhmani embracing' },
     { src: 'photo5.jpg', alt: 'Mohit Ramani and Shweta Lakhmani touching foreheads and holding hands outdoors' }
   ];
 
+  function attachCaseFallback(imgEl) {
+    if (!imgEl) return;
+    imgEl.addEventListener('error', () => {
+      const current = imgEl.getAttribute('src') || '';
+      if (!imgEl.dataset.caseFallback && /\.jpg$/i.test(current)) {
+        imgEl.dataset.caseFallback = '1';
+        imgEl.src = current.endsWith('.JPG')
+          ? current.slice(0, -4) + '.jpg'
+          : current.slice(0, -4) + '.JPG';
+      }
+    });
+  }
+
+  attachCaseFallback(document.querySelector('.photo-btn[data-index="1"] img'));
+
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
+  attachCaseFallback(lightboxImg);
   const lightboxCounter = document.getElementById('lightbox-counter');
   const lightboxClose = document.getElementById('lightbox-close');
   const lightboxPrev = document.getElementById('lightbox-prev');
@@ -561,6 +577,7 @@
     const item = photos[activePhotoIdx];
     const dict = translations[currentLang] || translations.en;
     const altKey = 'photo' + (activePhotoIdx + 1) + 'Alt';
+    delete lightboxImg.dataset.caseFallback;
     lightboxImg.src = item.src;
     lightboxImg.alt = dict[altKey] || item.alt;
     const counterText = (activePhotoIdx + 1) + ' / ' + photos.length;
